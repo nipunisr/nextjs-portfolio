@@ -22,13 +22,13 @@ const HeroSection = () => {
             <br></br>
             <TypeAnimation
               sequence={[
-                "Judy",
+                "Nipuni Ranathunga",
                 1000,
-                "Web Developer",
+                "Undergraduate",
                 1000,
-                "Mobile Developer",
+                "QA Engineer",
                 1000,
-                "UI/UX Designer",
+                "ISTQB Certified Tester",
                 1000,
               ]}
               wrapper="span"
@@ -37,8 +37,20 @@ const HeroSection = () => {
             />
           </h1>
           <p className="text-[#ADB7BE] text-base sm:text-lg mb-6 lg:text-xl">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam,
-            voluptuous.
+            I’m a passionate QA Engineer who believes quality isn’t just about finding bugs,
+            It’s about protecting user trust. I work across manual and automation testing, 
+            blending structured test design with creative problem-solving to build products 
+            that truly work for users, not just on paper. I enjoy breaking systems with curiosity 
+            and rebuilding them with logic.<br/><br/>
+            
+            As an ISTQB-certified tester, I practice testing with intent, clarity, 
+            and industry-aligned principles. 
+            My goal is simple: to make software feel effortless, dependable, 
+            and frustration-free — one test case, one automation flow, 
+            one quality decision at a time.
+            I am a quick learner and I am always
+            looking to expand my knowledge and skill set. I am a team player and
+            I am excited to work with others to provide amazing applications.
           </p>
           <div>
             <Link
